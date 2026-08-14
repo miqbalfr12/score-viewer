@@ -13,20 +13,22 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+ metadataBase: new URL("https://garut-horsebow-scoring.vercel.app"),
+
  title: "Garut Horsebow Scoring",
  description:
   "Papan skor real-time untuk kejuaraan Garut Scoring Horsebow - 15 Agustus 2026 di SOR Raa Adiwijaya.",
  openGraph: {
   title: "Garut Horsebow Scoring - Live Score",
   description: "Pantau skor dan peringkat peserta secara real-time di sini!",
-  url: "https://garut-horsebow-scoring.vercel.app",
+  url: "/",
   siteName: "Garut Horsebow Scoring",
   images: [
    {
     url: "/opengraph-image.png",
     width: 1200,
     height: 630,
-    alt: "Garut Horsebow Scoring - Live Score",
+    alt: "Garut Horsebow Scoring Preview",
    },
   ],
   locale: "id_ID",
